@@ -47,4 +47,4 @@ images/     visuel du README
 ```
 
 ## Compétences
-Jointures, agrégations, CTE, fonctions de fenêtrage, pandas, SQLAlchemy, openpyxl, matplotlib.
+SQL(Jointures, agrégations, CTE, fonctions de fenêtrage), pandas, SQLAlchemy, psycopg2, openpyxl, matplotlib, postgresql.
