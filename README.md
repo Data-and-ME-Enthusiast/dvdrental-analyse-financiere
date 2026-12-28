@@ -3,7 +3,7 @@
 Analyse du chiffre d’affaires d’une chaîne de location de DVD à deux magasins, avec PostgreSQL et Python.
 
 ## Questions métier
-1. Comment évoluent le CA, le panier moyen et le nombre de paiements par mois ?
+1. Calcul du CA, du panier moyen et du nombre de paiements par mois ?
 2. Comment se comparent les deux magasins ?
 3. Quelles catégories génèrent le revenu, et avec quelle part cumulée ?
 4. Quels films sont les plus et les moins rentables ?
